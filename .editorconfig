@@ -677,13 +677,13 @@ dotnet_diagnostic.xUnit3003.severity = error
 # CA1000: Do not declare static members on generic types — common pattern for Result<T>/PagedData<T>-style helpers
 dotnet_diagnostic.CA1000.severity = none
 
-# CA1034: Nested types should not be visible — every module's FieldsLengthLimitations groups related constants
+# CA1034: Nested types should not be visible — a public nested type can group what belongs to its parent, such as an entity's field limits
 dotnet_diagnostic.CA1034.severity = none
 
-# CA1040: Avoid empty interfaces — marker interfaces (IRequest, IEntity, IValueObject, I<Module>UnitOfWork) are load-bearing
+# CA1040: Avoid empty interfaces — marker interfaces (IRequest, IEntity, IValueObject) are load-bearing
 dotnet_diagnostic.CA1040.severity = none
 
-# CA1711: Identifiers should not have incorrect suffix — "Stream" is fixed domain vocabulary (IncomeStream)
+# CA1711: Identifiers should not have incorrect suffix — a domain word such as Stream or Queue can be the right name for a type
 dotnet_diagnostic.CA1711.severity = none
 
 # S2094: Remove this empty class — AssemblyMarker is a required reflection-discovery marker per module
